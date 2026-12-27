@@ -1,0 +1,9 @@
+*.zip
+*.pack
+*.bundle
+*.proof
+*.log
+__pycache__/
+.env*
+*PRIVATE*
+.DS_Store

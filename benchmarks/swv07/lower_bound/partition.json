@@ -1,0 +1,45 @@
+{
+  "split": 994358,
+  "yes": {
+    "split": 1057786,
+    "yes": "case01.proof",
+    "no": "case02.proof"
+  },
+  "no": {
+    "split": 988193,
+    "yes": {
+      "split": 1035302,
+      "yes": {
+        "split": 152499,
+        "yes": "case03.proof",
+        "no": "case04.proof"
+      },
+      "no": {
+        "split": 1057819,
+        "yes": "case05.proof",
+        "no": "case06.proof"
+      }
+    },
+    "no": {
+      "split": 1018910,
+      "yes": {
+        "split": 1057819,
+        "yes": {
+          "split": 1213401,
+          "yes": "case07.proof",
+          "no": "case08.proof"
+        },
+        "no": "case09.proof"
+      },
+      "no": {
+        "split": 992272,
+        "yes": "case10.proof",
+        "no": {
+          "split": 1004574,
+          "yes": "case11.proof",
+          "no": "case12.proof"
+        }
+      }
+    }
+  }
+}
