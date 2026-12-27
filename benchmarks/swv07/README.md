@@ -23,7 +23,13 @@ python3 -B benchmarks/swv07/schedule/check_schedule.py
 
 The checker tests all 280 job precedences and 2,850 pairs of operations on shared machines. It then reconstructs every start time from the machine orders. A successful run ends with `SWV07 feasible makespan 1592`. See the [schedule guide](schedule/) for the data formats.
 
+## Dataset and citation
+
+Goonewardena, M. (2026). *Improved Upper and Lower Bounds for the SWV07 Job-Shop Scheduling Problem Using DECVOR* (Version 1.0.0) [Dataset]. Zenodo. [10.5281/zenodo.25699914](https://doi.org/10.5281/zenodo.25699914)
+
 ## Verification archives
+
+Zenodo hosts the [complete archive as a single ZIP](https://zenodo.org/records/25699914/files/SWV07_Public_Submission.zip?download=1) and the [schedule-only ZIP](https://zenodo.org/records/25699914/files/SWV07_1592_Public.zip?download=1). To use the single ZIP with the commands below, save it in `benchmarks/swv07/archives/`. The repository also includes both results for offline use.
 
 | File | Contents |
 |---|---|

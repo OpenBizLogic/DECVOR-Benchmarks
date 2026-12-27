@@ -10,9 +10,9 @@ This repository publishes the evidence behind each result. The DECVOR solver and
 
 Each row links to one instance. Its folder contains the input, results, verification instructions and source attribution.
 
-| Problem class | Instance | Objective | Reference bounds | Proposed bounds | Status |
-|---|---|---|---:|---:|---|
-| Job-shop scheduling | [SWV07](benchmarks/swv07/) | Minimize makespan | 1,541–1,594 | **1,542–1,592** | Proposed for review |
+| Problem class | Instance | Objective | Reference bounds | Proposed bounds | Status | Dataset DOI |
+|---|---|---|---:|---:|---|---|
+| Job-shop scheduling | [SWV07](benchmarks/swv07/) | Minimize makespan | 1,541–1,594 | **1,542–1,592** | Proposed for review | [10.5281/zenodo.25699914](https://doi.org/10.5281/zenodo.25699914) |
 
 For minimization problems, a feasible solution sets an upper bound. A lower bound rules out objective values below it. When the two bounds coincide, they establish the optimum.
 
